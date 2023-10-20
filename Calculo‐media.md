@@ -1,16 +1,21 @@
-Algoritmo "VerificarIdade"
+Algoritmo "CalculoPotencia"
 
 Var
-    idade: inteiro
+    base, expoente, resultado, i: inteiro
 
 Inicio
-    Escreva("Informe sua idade: ")
-    Leia(idade)
+    Escreva("Informe a base: ")
+    Leia(base)
 
-    Se idade < 18 Então
-        Escreva("Você é menor de idade.")
-    Senão
-        Escreva("Você é maior de idade.")
-    FimSe
+    Escreva("Informe o expoente: ")
+    Leia(expoente)
+
+    resultado <- 1  // Inicialize o resultado como 1
+
+    Para i de 1 ate expoente Faca
+        resultado <- resultado * base  // Multiplica o resultado pela base
+    FimPara
+
+    Escreva("O resultado de ", base, " elevado a ", expoente, " é igual a ", resultado)
 
 FimAlgoritmo
